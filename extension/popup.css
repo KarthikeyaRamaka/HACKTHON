@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 280px; font-family: system-ui, sans-serif; }
+.popup { padding: 16px; background: #0a0a0a; color: #ededed; }
+.title { font-size: 1.1rem; font-weight: 700; margin: 0 0 12px; color: rgb(0, 240, 255); }
+.meter { text-align: center; padding: 12px; background: #111; border: 1px solid rgba(255,255,255,0.1); border-radius: 4px; margin-bottom: 12px; }
+.value { display: block; font-size: 2rem; font-weight: 800; }
+.label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: #a1a1aa; }
+.status { min-height: 20px; font-size: 0.8rem; color: #a1a1aa; margin-bottom: 8px; white-space: normal; word-break: break-word; }
+.status.error { color: #ededed; }
+.backend-url { font-size: 0.7rem; color: #71717a; margin-bottom: 12px; }
+.actions { display: flex; gap: 8px; }
+.btn { flex: 1; padding: 10px; border: none; border-radius: 4px; font-weight: 600; cursor: pointer; }
+.btn-start { background: rgb(0, 240, 255); color: #000; }
+.btn-start:hover:not(:disabled) { filter: brightness(1.1); }
+.btn-stop { background: #2a2a2a; color: #fff; }
+.btn-stop:hover:not(:disabled) { background: #3a3a3a; }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.hint { font-size: 0.7rem; color: #71717a; margin: 12px 0 0; }

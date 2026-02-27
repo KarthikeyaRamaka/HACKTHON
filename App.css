@@ -1,0 +1,28 @@
+/* App specific styles */
+.trust-meter-animation {
+  transition: width 0.5s ease-out;
+}
+
+.claim-card-enter {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.claim-card-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.pulse-ring {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}

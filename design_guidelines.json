@@ -1,0 +1,129 @@
+{
+  "design_system": {
+    "theme": "dark",
+    "typography": {
+      "font_family": {
+        "heading": "Chivo, sans-serif",
+        "body": "Inter, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-5xl md:text-7xl font-black tracking-tight leading-none",
+        "h2": "text-3xl md:text-5xl font-bold tracking-tight",
+        "h3": "text-2xl md:text-3xl font-bold tracking-tight",
+        "body": "text-base md:text-lg leading-relaxed text-muted-foreground",
+        "caption": "text-sm text-muted-foreground font-mono tracking-wide uppercase"
+      }
+    },
+    "colors": {
+      "palette": {
+        "background": "#050505",
+        "foreground": "#EDEDED",
+        "card": "#0F0F0F",
+        "card_foreground": "#FFFFFF",
+        "primary": "#00F0FF",
+        "primary_foreground": "#000000",
+        "secondary": "#1A1A1A",
+        "secondary_foreground": "#FFFFFF",
+        "muted": "#2A2A2A",
+        "muted_foreground": "#A1A1AA",
+        "accent": "#1E1E1E",
+        "accent_foreground": "#FFFFFF",
+        "destructive": "#FF2A6D",
+        "destructive_foreground": "#FFFFFF",
+        "border": "#27272A",
+        "input": "#27272A",
+        "ring": "#00F0FF"
+      },
+      "status": {
+        "success": "#39FF14",
+        "warning": "#FFD300",
+        "error": "#FF2A6D",
+        "info": "#00F0FF"
+      }
+    },
+    "spacing": {
+      "container_padding": "p-4 md:p-8 lg:p-12",
+      "section_gap": "gap-8 md:gap-16 lg:gap-24",
+      "item_gap": "gap-4 md:gap-6"
+    },
+    "radius": {
+      "default": "rounded-none",
+      "card": "rounded-sm",
+      "button": "rounded-none"
+    },
+    "shadows": {
+      "default": "shadow-[0_0_15px_rgba(0,240,255,0.1)]",
+      "hover": "shadow-[0_0_25px_rgba(0,240,255,0.25)]",
+      "error": "shadow-[0_0_15px_rgba(255,42,109,0.2)]"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "bg-black/40 backdrop-blur-xl border border-white/10",
+    "neon_glow": "shadow-[0_0_10px_theme('colors.primary.DEFAULT')]",
+    "scanlines": "bg-[linear-gradient(rgba(18,16,16,0)_50%,rgba(0,0,0,0.25)_50%),linear-gradient(90deg,rgba(255,0,0,0.06),rgba(0,255,0,0.02),rgba(0,0,255,0.06))]",
+    "grid_background": "bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"
+  },
+  "layout_strategies": {
+    "landing_page": {
+      "type": "bento_grid",
+      "grid_cols": "grid-cols-1 md:grid-cols-12",
+      "gap": "gap-4 md:gap-8",
+      "hero_section": "col-span-full h-[80vh] flex items-center justify-center relative overflow-hidden",
+      "feature_card": "col-span-full md:col-span-6 lg:col-span-4 p-8 border border-white/10 bg-card hover:bg-accent transition-colors"
+    },
+    "dashboard": {
+      "type": "high_density",
+      "grid_cols": "grid-cols-1 lg:grid-cols-12",
+      "gap": "gap-4",
+      "video_area": "lg:col-span-8 h-[60vh] lg:h-[80vh] bg-black relative rounded-sm border border-white/10",
+      "sidebar": "lg:col-span-4 h-full flex flex-col gap-4 overflow-hidden"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 font-bold uppercase tracking-wider px-8 py-3 rounded-none transition-all hover:shadow-[0_0_20px_theme('colors.primary.DEFAULT')]",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 font-medium px-6 py-2 rounded-none border border-white/10",
+      "ghost": "hover:bg-accent hover:text-accent-foreground"
+    },
+    "cards": {
+      "base": "bg-card text-card-foreground border border-border shadow-sm rounded-sm p-6",
+      "hover_effect": "hover:border-primary/50 transition-colors duration-300"
+    },
+    "inputs": {
+      "base": "bg-black border border-input px-4 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 rounded-none"
+    },
+    "trust_meter": {
+      "container": "relative h-2 w-full bg-muted overflow-hidden rounded-full",
+      "indicator": "h-full transition-all duration-500 ease-out",
+      "colors": {
+        "high": "bg-[#39FF14]",
+        "medium": "bg-[#FFD300]",
+        "low": "bg-[#FF2A6D]"
+      }
+    }
+  },
+  "image_urls": {
+    "hero_background": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwxfHxmdXR1cmlzdGljJTIwZmluYW5jaWFsJTIwZGlnaXRhbCUyMGludGVyZmFjZSUyMGRhdGF8ZW58MHx8fHwxNzcxNjgxNjQwfDA&ixlib=rb-4.1.0&q=85",
+    "feature_texture": "https://images.unsplash.com/photo-1642751226315-e6dc6b47fd54?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwzfHxmdXR1cmlzdGljJTIwZmluYW5jaWFsJTIwZGlnaXRhbCUyMGludGVyZmFjZSUyMGRhdGF8ZW58MHx8fHwxNzcxNjgxNjQwfDA&ixlib=rb-4.1.0&q=85",
+    "user_context": "https://images.pexels.com/photos/4006531/pexels-photo-4006531.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+  },
+  "universal_guidelines": {
+    "data_testid": "All interactive elements MUST have a 'data-testid' attribute (kebab-case). Example: 'login-submit-button', 'transcription-scroll-area'.",
+    "toast_notifications": "Use 'sonner' for all toast notifications. Import { toast } from 'sonner'.",
+    "accessibility": "Ensure all text has sufficient contrast (WCAG AA). Use 'aria-label' for icon-only buttons.",
+    "motion": "Use 'framer-motion' for complex animations. Use CSS transitions for simple hover states. Respect 'prefers-reduced-motion'.",
+    "charts": "Use 'recharts' with custom tooltips styled to match the dark theme.",
+    "iconography": "Use 'lucide-react' for all icons. Stroke width should be 1.5px or 2px for clarity."
+  },
+  "instructions_to_main_agent": [
+    "1. IMPLEMENT DARK MODE AS DEFAULT. Do not create a toggle unless necessary.",
+    "2. Use the 'Chivo' font for all headings. Import it from Google Fonts.",
+    "3. The 'Overlay' component must be draggable and resizable if possible, or at least fixed with a high z-index.",
+    "4. Real-time transcription should auto-scroll to the bottom but allow the user to scroll up to pause.",
+    "5. The Trust Meter must be the most visible element on the screen when active.",
+    "6. Use the 'scanlines' visual enhancer on the dashboard background for a subtle tech feel.",
+    "7. Ensure the mobile view stacks the video and transcript vertically."
+  ]
+}
+

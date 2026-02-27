@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <h1 class="title">FinTok Truth</h1>
+    <div id="meter" class="meter">
+      <span id="value" class="value">—</span>
+      <span id="label" class="label">Trust score</span>
+    </div>
+    <div id="status" class="status"></div>
+    <div id="backendUrl" class="backend-url"></div>
+    <div class="key-entry">
+      <input id="openaiKey" type="password" placeholder="OpenAI API key (sk-...)" />
+      <button id="saveKeyBtn" class="btn">Save key</button>
+    </div>
+    <div class="actions">
+      <button id="btnStart" class="btn btn-start">Start capture</button>
+      <button id="btnStop" class="btn btn-stop" disabled>Stop</button>
+    </div>
+    <p class="hint">Backend must be running. Capture runs in background; trust meter appears on the page.</p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
